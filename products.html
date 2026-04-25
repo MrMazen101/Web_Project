@@ -1,4 +1,3 @@
-<!-- products.html -->
 <!DOCTYPE html>
 <html lang="en">
 
@@ -11,8 +10,8 @@
 <body>
 
     <nav>
-        <a href="index.html">Home</a> |
-        <a href="products.html">Services</a> |
+        <a href="index.html">Home</a>
+        <a href="products.html">Services</a>
         <a href="contact.html">Contact</a>
     </nav>
 
@@ -22,31 +21,18 @@
         <p>Here are the AI services we offer:</p>
 
         <table border="1">
-            <tr>
-                <th>Service Name</th>
-                <th>Price</th>
-                <th>Description</th>
-            </tr>
-            <tr>
-                <td>Machine Learning</td>
-                <td>$500</td>
-                <td>Build smart prediction models for your business</td>
-            </tr>
-            <tr>
-                <td>Computer Vision</td>
-                <td>$700</td>
-                <td>Detect and recognize objects in images</td>
-            </tr>
-            <tr>
-                <td>Chatbot</td>
-                <td>$300</td>
-                <td>Automated assistant to answer customer questions</td>
-            </tr>
-            <tr>
-                <td>Data Analysis</td>
-                <td>$400</td>
-                <td>Analyze your data and find useful insights</td>
-            </tr>
+            <thead>
+                <tr>
+                    <th>Service Name</th>
+                    <th>Price</th>
+                    <th>Description</th>
+                </tr>
+            </thead>
+            <tbody id="products-table-body">
+                <tr>
+                    <td colspan="3" style="text-align:center; color:#aac4ff;">Loading...</td>
+                </tr>
+            </tbody>
         </table>
 
         <br>
@@ -54,7 +40,8 @@
 
     </div>
 
-    <p>© 2024 AI Solutions Hub</p>
+    <footer>© 2024 AI Solutions Hub</footer>
 
+    <script src="script_2.js"></script>
 </body>
 </html>
