@@ -1,0 +1,10 @@
+{
+  "products": [
+    { "id": 1, "name": "Machine Learning", "price": "$500", "description": "Build smart prediction models for your business" },
+    { "id": 2, "name": "Computer Vision", "price": "$700", "description": "Detect and recognize objects in images" },
+    { "id": 3, "name": "Chatbot", "price": "$300", "description": "Automated assistant to answer customer questions" },
+    { "id": 4, "name": "Data Analysis", "price": "$400", "description": "Analyze your data and find useful insights" },
+    { "id": 5, "name": "NLP Solutions", "price": "$600", "description": "Process and understand human language with AI" }
+  ],
+  "messages": []
+}
